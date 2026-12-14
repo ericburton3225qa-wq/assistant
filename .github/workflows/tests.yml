@@ -60,7 +60,7 @@ jobs:
           uv run --project evals --frozen nemo-eval validate --suite live-challenge
       - name: Upload evaluator test results
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: evaluator-tests
           path: artifacts/eval/tests/junit.xml
